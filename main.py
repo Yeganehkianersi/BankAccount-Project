@@ -100,7 +100,7 @@ def __float__(self):
 def __bool__(self):
     return self.is_active and self.balance > 0
 
-تابع اصلی برای تست پروژه
+#تابع اصلی برای تست پروژه
 
 def main():
 
@@ -161,5 +161,5 @@ if account:
 else:
     print("Account is inactive or has no balance.")
 
-if name == "main":
-main()
+if __name__ == "__main__":
+    main()
